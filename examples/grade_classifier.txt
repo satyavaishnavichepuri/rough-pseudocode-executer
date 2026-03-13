@@ -1,0 +1,16 @@
+# Example 3 — Grade Classifier (IF/ELIF/ELSE)
+set score TO 73
+display "Score:"
+display score
+IF score >= 90 THEN
+    display "Grade: A"
+ELIF score >= 80 THEN
+    display "Grade: B"
+ELIF score >= 70 THEN
+    display "Grade: C"
+ELIF score >= 60 THEN
+    display "Grade: D"
+ELSE
+    display "Grade: F"
+ENDIF
+terminate

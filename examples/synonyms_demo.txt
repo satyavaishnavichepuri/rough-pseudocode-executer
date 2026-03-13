@@ -1,0 +1,27 @@
+# Example 4 — Synonym & Misspelling Stress Test
+# Every keyword is written differently each time
+
+# Assignment synonyms
+set    x TO 1
+assign y 2
+put    3 in z
+store  4 in w
+let    v be 5
+
+# Print synonyms
+print  x
+display y
+show   z
+output w
+say    v
+write  x
+echo   y
+
+# Misspelled keywords — fuzzy matching handles these
+prnt   z
+shwo   w
+displya v
+prnit  x
+
+# Termination synonyms — all mean END
+stop

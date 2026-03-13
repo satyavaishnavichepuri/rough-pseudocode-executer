@@ -1,0 +1,8 @@
+# Core dependency — fuzzy string matching
+# rapidfuzz is preferred (faster C extension).
+# If unavailable, the system automatically falls back to stdlib difflib.
+rapidfuzz>=3.0.0
+
+# Optional: fuzzywuzzy is an alternative fuzzy matcher
+# fuzzywuzzy>=0.18.0
+# python-Levenshtein>=0.12.0

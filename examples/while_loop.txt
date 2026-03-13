@@ -1,0 +1,18 @@
+# Example 5 — WHILE loop: countdown + running sum
+set counter TO 5
+display "Countdown:"
+WHILE counter > 0
+    display counter
+    set counter TO counter - 1
+ENDWHILE
+display "Liftoff!"
+
+set total TO 0
+set i TO 1
+WHILE i <= 10
+    set total TO total + i
+    set i TO i + 1
+ENDWHILE
+display "Sum 1..10 ="
+display total
+end

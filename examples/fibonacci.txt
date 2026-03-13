@@ -1,0 +1,14 @@
+# Example 2 — Fibonacci (FOR loop)
+set a TO 0
+set b TO 1
+set n TO 8
+display "Fibonacci sequence:"
+display a
+display b
+FOR i FROM 3 TO n
+    set temp TO a + b
+    set a TO b
+    set b TO temp
+    display b
+ENDFOR
+stop

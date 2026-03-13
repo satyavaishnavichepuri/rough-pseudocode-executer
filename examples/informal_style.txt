@@ -1,0 +1,20 @@
+# Example 7 — Informal / natural language style
+# Written like someone who has never programmed before
+
+put 5 in x
+put 10 in y
+
+show x
+show y
+
+when x < y then
+    say "x is smaller"
+otherwise
+    say "y is smaller or equal"
+fi
+
+fro i frm 1 to 5
+    output i
+next
+
+finish

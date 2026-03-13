@@ -1,0 +1,6 @@
+# Example 1 — Hello World (basic synonyms)
+set message TO "Hello, World!"
+display message
+show "Welcome to the Translator!"
+prnt "Testing misspelled print"
+stop
